@@ -35,7 +35,7 @@ version = "11.6.5"
 repo = "schollz/croc"
 
 [tools.dotup]
-version = "0.2.0"
+version = "0.3.0"
 repo = "Xoffio/dotup"
 
 [tools.dotup.dotup.assets]
@@ -128,7 +128,7 @@ version = "0.12.5"
 repo = "neovim/neovim"
 
 [tools.opencode]
-version = "2.2.6"
+version = "2.3.2"
 repo = "anomalyco/opencode"
 
 [tools.opencode.dotup.assets]
