@@ -124,7 +124,7 @@ windows_amd64 = "^lazygit_[0-9.]+_windows_x86_64\\.zip$"
 # glibc >= 2.29, neovim/neovim-releases for older) and has no checksum today.
 # dotup version-checks it against neovim/neovim and never touches hashes.
 [tools.neovim]
-version = "0.12.5"
+version = "0.12.6"
 repo = "neovim/neovim"
 
 [tools.opencode]

@@ -1,10 +1,14 @@
 {{- if .install.nvim }}
-[".config/nvim"]
+{{- $configPath := ".config/nvim" }}
+{{- if eq .chezmoi.os "windows" }}
+{{-   $configPath = "AppData/Local/nvim" }}
+{{- end }}
+["{{ $configPath }}"]
 type = "git-repo"
 url = "https://github.com/Xoffio/astrofile.git"
 refreshPeriod = "24h"
 
-[".config/nvim".pull]
+["{{ $configPath }}".pull]
 args = ["--rebase", "--autostash"]
 
 # neovim: use legacy neovim-releases build on old Linux systems (glibc ≤ 2.28);
