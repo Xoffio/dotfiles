@@ -1,0 +1,70 @@
+{{- if eq .chezmoi.os "windows" -}}
+# Install PSReadLine for the current user.
+#
+# PSReadLine gives the PowerShell console line editing: history, multi-line
+# editing, syntax highlighting, predictions. Windows PowerShell 5.1 ships an
+# old bundled copy (and none at all on some images), PowerShell 7+ ships a
+# much newer one - installing from the PowerShell Gallery keeps every shell on
+# the machine on the same, current version.
+#
+# CurrentUser scope, so no elevation is required. Installs under
+# Documents\WindowsPowerShell\Modules (5.1) or Documents\PowerShell\Modules (7+),
+# depending on which shell runs this script.
+#
+# Note: PSReadLine must be loaded explicitly (Import-Module) - installed
+# modules are not imported automatically. The profile does that.
+$ErrorActionPreference = "Continue"
+
+# The PowerShell Gallery dropped support for TLS 1.0/1.1 in April 2020, and
+# older Windows still defaults to those, which breaks the gallery download.
+# This must run before anything talks to the gallery or NuGet.
+[Net.ServicePointManager]::SecurityProtocol =
+    [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
+
+if (-not (Get-Command Install-Module -ErrorAction SilentlyContinue)) {
+    Write-Warning "Install-Module not found (PowerShellGet missing); skipping PSReadLine install"
+    exit 0
+}
+
+# A clean Windows PowerShell 5.1 has no NuGet provider, and Install-Module
+# would try to prompt for it, which fails under non-interactive -File.
+try {
+    if (-not (Get-PackageProvider -Name NuGet -ListAvailable -ErrorAction SilentlyContinue)) {
+        Install-PackageProvider -Name NuGet -MinimumVersion 2.8.5.201 -Scope CurrentUser -Force -ErrorAction Stop | Out-Null
+    }
+} catch {
+    Write-Warning "Could not install the NuGet provider: $_"
+}
+
+# PSGallery is registered as Untrusted by default, which makes Install-Module
+# ask for confirmation. This script runs non-interactively (chezmoi runs .ps1
+# with -File), so trust the gallery up front instead of relying on the prompt
+# defaulting to "yes".
+try {
+    if (-not (Get-PSRepository -Name PSGallery -ErrorAction SilentlyContinue)) {
+        Register-PSRepository -Default -ErrorAction Stop | Out-Null
+    }
+    if ((Get-PSRepository -Name PSGallery).InstallationPolicy -ne "Trusted") {
+        Set-PSRepository -Name PSGallery -InstallationPolicy Trusted -ErrorAction Stop
+    }
+} catch {
+    Write-Warning "Could not set the PSGallery installation policy: $_"
+}
+
+# Skip the install if the newest copy on disk is already current.
+$installed = Get-Module -ListAvailable -Name PSReadLine |
+    Sort-Object Version -Descending | Select-Object -First 1
+$latest = Find-Module -Name PSReadLine -ErrorAction SilentlyContinue
+
+if ($installed -and $latest -and $installed.Version -ge [version]$latest.Version) {
+    Write-Host "PSReadLine $($installed.Version) is up to date."
+    exit 0
+}
+
+try {
+    Install-Module -Name PSReadLine -Scope CurrentUser -Force -SkipPublisherCheck -ErrorAction Stop
+    Write-Host "PSReadLine installed."
+} catch {
+    Write-Warning "Failed to install PSReadLine: $_"
+}
+{{- end }}
