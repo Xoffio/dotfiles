@@ -1,4 +1,4 @@
-{{- if eq .chezmoi.os "windows" }}
+{{- if and (eq .chezmoi.os "windows") .install.nvim }}
 $nvimBin = Join-Path $HOME ".local\share\nvim-app\bin"
 $userPath = [Environment]::GetEnvironmentVariable("Path", "User")
 if (-not $userPath) { $userPath = "" }
