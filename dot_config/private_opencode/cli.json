@@ -1,0 +1,7 @@
+{
+  "plugins": ["./herdr-opencode"],
+  "terminal": {
+    "title": true,
+    "copy": "select"
+  }
+}
