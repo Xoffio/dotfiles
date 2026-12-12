@@ -22,10 +22,15 @@ args = ["--rebase", "--autostash"]
 type = "archive"
 {{ if $oldLinux -}}
 url = "https://github.com/neovim/neovim-releases/releases/download/v{{ .tools.neovim.version }}/nvim-linux-{{ if eq .chezmoi.arch `arm64` }}arm64{{ else }}x86_64{{ end }}.tar.gz"
-{{ else -}}
-url = "https://github.com/neovim/neovim/releases/download/v{{ .tools.neovim.version }}/nvim-{{ if eq .chezmoi.os `darwin` }}macos{{ else }}linux{{ end }}-{{ if eq .chezmoi.arch `arm64` }}arm64{{ else }}x86_64{{ end }}.tar.gz"
-{{ end -}}
 exact = true
 stripComponents = 1
+{{ else if eq .chezmoi.os "windows" -}}
+url = "https://github.com/neovim/neovim/releases/download/v{{ .tools.neovim.version }}/nvim-win{{ if eq .chezmoi.arch `arm64` }}-arm64{{ else }}64{{ end }}.zip"
+stripComponents = 1
+{{ else -}}
+url = "https://github.com/neovim/neovim/releases/download/v{{ .tools.neovim.version }}/nvim-{{ if eq .chezmoi.os `darwin` }}macos{{ else }}linux{{ end }}-{{ if eq .chezmoi.arch `arm64` }}arm64{{ else }}x86_64{{ end }}.tar.gz"
+exact = true
+stripComponents = 1
+{{ end -}}
 
 {{- end }}

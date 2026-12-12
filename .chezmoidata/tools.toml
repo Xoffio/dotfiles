@@ -9,14 +9,14 @@
 # the bottom).
 
 [tools.atuin]
-version = "18.25.0"
+version = "18.27.0"
 repo = "atuinsh/atuin"
 
 [tools.atuin.dotup.assets]
-linux_amd64   = "^atuin-x86_64-unknown-linux-musl\\.tar\\.gz$"
-linux_arm64   = "^atuin-aarch64-unknown-linux-musl\\.tar\\.gz$"
-darwin_amd64  = "^atuin-x86_64-apple-darwin\\.tar\\.gz$"
-darwin_arm64  = "^atuin-aarch64-apple-darwin\\.tar\\.gz$"
+linux_amd64 = "^atuin-x86_64-unknown-linux-musl\\.tar\\.gz$"
+linux_arm64 = "^atuin-aarch64-unknown-linux-musl\\.tar\\.gz$"
+darwin_amd64 = "^atuin-x86_64-apple-darwin\\.tar\\.gz$"
+darwin_arm64 = "^atuin-aarch64-apple-darwin\\.tar\\.gz$"
 windows_amd64 = "^atuin-x86_64-pc-windows-msvc\\.zip$"
 
 [tools.bat]
@@ -24,10 +24,10 @@ version = "0.26.1"
 repo = "sharkdp/bat"
 
 [tools.bat.dotup.assets]
-linux_amd64   = "^bat-v[0-9.]+-x86_64-unknown-linux-musl\\.tar\\.gz$"
-linux_arm64   = "^bat-v[0-9.]+-aarch64-unknown-linux-gnu\\.tar\\.gz$"
-darwin_amd64  = "^bat-v[0-9.]+-x86_64-apple-darwin\\.tar\\.gz$"
-darwin_arm64  = "^bat-v[0-9.]+-aarch64-apple-darwin\\.tar\\.gz$"
+linux_amd64 = "^bat-v[0-9.]+-x86_64-unknown-linux-musl\\.tar\\.gz$"
+linux_arm64 = "^bat-v[0-9.]+-aarch64-unknown-linux-gnu\\.tar\\.gz$"
+darwin_amd64 = "^bat-v[0-9.]+-x86_64-apple-darwin\\.tar\\.gz$"
+darwin_arm64 = "^bat-v[0-9.]+-aarch64-apple-darwin\\.tar\\.gz$"
 windows_amd64 = "^bat-v[0-9.]+-x86_64-pc-windows-msvc\\.zip$"
 
 [tools.croc]
@@ -39,17 +39,17 @@ version = "0.3.0"
 repo = "Xoffio/dotup"
 
 [tools.dotup.dotup.assets]
-linux_amd64   = "^dotup-linux-x86_64\\.tar\\.gz$"
-linux_arm64   = "^dotup-linux-aarch64\\.tar\\.gz$"
-darwin_amd64  = "^dotup-darwin-x86_64\\.tar\\.gz$"
-darwin_arm64  = "^dotup-darwin-aarch64\\.tar\\.gz$"
+linux_amd64 = "^dotup-linux-x86_64\\.tar\\.gz$"
+linux_arm64 = "^dotup-linux-aarch64\\.tar\\.gz$"
+darwin_amd64 = "^dotup-darwin-x86_64\\.tar\\.gz$"
+darwin_arm64 = "^dotup-darwin-aarch64\\.tar\\.gz$"
 windows_amd64 = "^dotup-windows-x86_64\\.zip$"
 
 [tools.croc.dotup.assets]
-linux_amd64   = "^croc_v[0-9.]+_Linux-64bit\\.tar\\.gz$"
-linux_arm64   = "^croc_v[0-9.]+_Linux-ARM64\\.tar\\.gz$"
-darwin_amd64  = "^croc_v[0-9.]+_macOS-64bit\\.tar\\.gz$"
-darwin_arm64  = "^croc_v[0-9.]+_macOS-ARM64\\.tar\\.gz$"
+linux_amd64 = "^croc_v[0-9.]+_Linux-64bit\\.tar\\.gz$"
+linux_arm64 = "^croc_v[0-9.]+_Linux-ARM64\\.tar\\.gz$"
+darwin_amd64 = "^croc_v[0-9.]+_macOS-64bit\\.tar\\.gz$"
+darwin_arm64 = "^croc_v[0-9.]+_macOS-ARM64\\.tar\\.gz$"
 windows_amd64 = "^croc_v[0-9.]+_Windows-64bit\\.zip$"
 
 [tools.fd]
@@ -57,10 +57,10 @@ version = "10.5.0"
 repo = "sharkdp/fd"
 
 [tools.fd.dotup.assets]
-linux_amd64   = "^fd-v[0-9.]+-x86_64-unknown-linux-musl\\.tar\\.gz$"
-linux_arm64   = "^fd-v[0-9.]+-aarch64-unknown-linux-gnu\\.tar\\.gz$"
-darwin_amd64  = "^fd-v[0-9.]+-x86_64-apple-darwin\\.tar\\.gz$"
-darwin_arm64  = "^fd-v[0-9.]+-aarch64-apple-darwin\\.tar\\.gz$"
+linux_amd64 = "^fd-v[0-9.]+-x86_64-unknown-linux-musl\\.tar\\.gz$"
+linux_arm64 = "^fd-v[0-9.]+-aarch64-unknown-linux-gnu\\.tar\\.gz$"
+darwin_amd64 = "^fd-v[0-9.]+-x86_64-apple-darwin\\.tar\\.gz$"
+darwin_arm64 = "^fd-v[0-9.]+-aarch64-apple-darwin\\.tar\\.gz$"
 windows_amd64 = "^fd-v[0-9.]+-x86_64-pc-windows-msvc\\.zip$"
 
 [tools.fzf]
@@ -68,22 +68,22 @@ version = "0.74.5"
 repo = "junegunn/fzf"
 
 [tools.fzf.dotup.assets]
-linux_amd64   = "^fzf-[0-9.]+-linux_amd64\\.tar\\.gz$"
-linux_arm64   = "^fzf-[0-9.]+-linux_arm64\\.tar\\.gz$"
-darwin_amd64  = "^fzf-[0-9.]+-darwin_amd64\\.tar\\.gz$"
-darwin_arm64  = "^fzf-[0-9.]+-darwin_arm64\\.tar\\.gz$"
+linux_amd64 = "^fzf-[0-9.]+-linux_amd64\\.tar\\.gz$"
+linux_arm64 = "^fzf-[0-9.]+-linux_arm64\\.tar\\.gz$"
+darwin_amd64 = "^fzf-[0-9.]+-darwin_amd64\\.tar\\.gz$"
+darwin_arm64 = "^fzf-[0-9.]+-darwin_arm64\\.tar\\.gz$"
 windows_amd64 = "^fzf-[0-9.]+-windows_amd64\\.zip$"
 
 # herdr ships bare binaries on linux/macos, zip on windows.
 [tools.gdu]
-version = "5.38.0"
+version = "6.0.0"
 repo = "dundee/gdu"
 
 [tools.gdu.dotup.assets]
-linux_amd64   = "^gdu_linux_amd64_static\\.tgz$"
-linux_arm64   = "^gdu_linux_arm64\\.tgz$"
-darwin_amd64  = "^gdu_darwin_amd64\\.tgz$"
-darwin_arm64  = "^gdu_darwin_arm64\\.tgz$"
+linux_amd64 = "^gdu_linux_amd64_static\\.tgz$"
+linux_arm64 = "^gdu_linux_arm64\\.tgz$"
+darwin_amd64 = "^gdu_darwin_amd64\\.tgz$"
+darwin_arm64 = "^gdu_darwin_arm64\\.tgz$"
 windows_amd64 = "^gdu_windows_amd64\\.exe\\.zip$"
 windows_arm64 = "^gdu_windows_arm64\\.exe\\.zip$"
 
@@ -92,8 +92,8 @@ version = "0.9.5"
 repo = "herdrdev/herdr"
 
 [tools.herdr.dotup.assets]
-linux_amd64   = "^herdr-linux-x86_64$"
-darwin_arm64  = "^herdr-macos-aarch64$"
+linux_amd64 = "^herdr-linux-x86_64$"
+darwin_arm64 = "^herdr-macos-aarch64$"
 windows_amd64 = "^herdr-windows-x86_64\\.zip$"
 
 [tools.jq]
@@ -101,22 +101,22 @@ version = "1.8.2"
 repo = "jqlang/jq"
 
 [tools.jq.dotup.assets]
-linux_amd64   = "^jq-linux-amd64$"
-linux_arm64   = "^jq-linux-arm64$"
-darwin_amd64  = "^jq-macos-amd64$"
-darwin_arm64  = "^jq-macos-arm64$"
+linux_amd64 = "^jq-linux-amd64$"
+linux_arm64 = "^jq-linux-arm64$"
+darwin_amd64 = "^jq-macos-amd64$"
+darwin_arm64 = "^jq-macos-arm64$"
 windows_amd64 = "^jq-windows-amd64\\.exe$"
 
 # lazygit uses x86_64 (not amd64) in asset names.
 [tools.lazygit]
-version = "0.66.3"
+version = "0.67.0"
 repo = "jesseduffield/lazygit"
 
 [tools.lazygit.dotup.assets]
-linux_amd64   = "^lazygit_[0-9.]+_linux_x86_64\\.tar\\.gz$"
-linux_arm64   = "^lazygit_[0-9.]+_linux_arm64\\.tar\\.gz$"
-darwin_amd64  = "^lazygit_[0-9.]+_darwin_x86_64\\.tar\\.gz$"
-darwin_arm64  = "^lazygit_[0-9.]+_darwin_arm64\\.tar\\.gz$"
+linux_amd64 = "^lazygit_[0-9.]+_linux_x86_64\\.tar\\.gz$"
+linux_arm64 = "^lazygit_[0-9.]+_linux_arm64\\.tar\\.gz$"
+darwin_amd64 = "^lazygit_[0-9.]+_darwin_x86_64\\.tar\\.gz$"
+darwin_arm64 = "^lazygit_[0-9.]+_darwin_arm64\\.tar\\.gz$"
 windows_amd64 = "^lazygit_[0-9.]+_windows_x86_64\\.zip$"
 
 # EDGE CASE: neovim has no dotup section on purpose. Its external downloads
@@ -124,18 +124,18 @@ windows_amd64 = "^lazygit_[0-9.]+_windows_x86_64\\.zip$"
 # glibc >= 2.29, neovim/neovim-releases for older) and has no checksum today.
 # dotup version-checks it against neovim/neovim and never touches hashes.
 [tools.neovim]
-version = "0.12.6"
+version = "0.13.0"
 repo = "neovim/neovim"
 
 [tools.opencode]
-version = "2.3.2"
+version = "2.5.1"
 repo = "anomalyco/opencode"
 
 [tools.opencode.dotup.assets]
-linux_amd64   = "^opencode-linux-x64\\.tar\\.gz$"
-linux_arm64   = "^opencode-linux-arm64\\.tar\\.gz$"
-darwin_amd64  = "^opencode-darwin-x64-baseline\\.zip$"
-darwin_arm64  = "^opencode-darwin-arm64\\.zip$"
+linux_amd64 = "^opencode-linux-x64\\.tar\\.gz$"
+linux_arm64 = "^opencode-linux-arm64\\.tar\\.gz$"
+darwin_amd64 = "^opencode-darwin-x64-baseline\\.zip$"
+darwin_arm64 = "^opencode-darwin-arm64\\.zip$"
 windows_amd64 = "^opencode-windows-x64-baseline\\.zip$"
 
 [tools.ripgrep]
@@ -143,10 +143,10 @@ version = "15.2.0"
 repo = "burntsushi/ripgrep"
 
 [tools.ripgrep.dotup.assets]
-linux_amd64   = "^ripgrep-[0-9.]+-x86_64-unknown-linux-musl\\.tar\\.gz$"
-linux_arm64   = "^ripgrep-[0-9.]+-aarch64-unknown-linux-gnu\\.tar\\.gz$"
-darwin_amd64  = "^ripgrep-[0-9.]+-x86_64-apple-darwin\\.tar\\.gz$"
-darwin_arm64  = "^ripgrep-[0-9.]+-aarch64-apple-darwin\\.tar\\.gz$"
+linux_amd64 = "^ripgrep-[0-9.]+-x86_64-unknown-linux-musl\\.tar\\.gz$"
+linux_arm64 = "^ripgrep-[0-9.]+-aarch64-unknown-linux-gnu\\.tar\\.gz$"
+darwin_amd64 = "^ripgrep-[0-9.]+-x86_64-apple-darwin\\.tar\\.gz$"
+darwin_arm64 = "^ripgrep-[0-9.]+-aarch64-apple-darwin\\.tar\\.gz$"
 windows_amd64 = "^ripgrep-[0-9.]+-x86_64-pc-windows-msvc\\.zip$"
 
 [tools.sendme]
@@ -154,10 +154,10 @@ version = "0.37.1"
 repo = "n0-computer/sendme"
 
 [tools.sendme.dotup.assets]
-linux_amd64   = "^sendme-v[0-9.]+-linux-x86_64\\.tar\\.gz$"
-linux_arm64   = "^sendme-v[0-9.]+-linux-aarch64\\.tar\\.gz$"
-darwin_amd64  = "^sendme-v[0-9.]+-darwin-x86_64\\.tar\\.gz$"
-darwin_arm64  = "^sendme-v[0-9.]+-darwin-aarch64\\.tar\\.gz$"
+linux_amd64 = "^sendme-v[0-9.]+-linux-x86_64\\.tar\\.gz$"
+linux_arm64 = "^sendme-v[0-9.]+-linux-aarch64\\.tar\\.gz$"
+darwin_amd64 = "^sendme-v[0-9.]+-darwin-x86_64\\.tar\\.gz$"
+darwin_arm64 = "^sendme-v[0-9.]+-darwin-aarch64\\.tar\\.gz$"
 windows_amd64 = "^sendme-v[0-9.]+-windows-x86_64\\.zip$"
 
 [tools.tv]
@@ -165,10 +165,10 @@ version = "0.15.9"
 repo = "alexpasmantier/television"
 
 [tools.tv.dotup.assets]
-linux_amd64   = "^tv-[0-9.]+-x86_64-unknown-linux-musl\\.tar\\.gz$"
-linux_arm64   = "^tv-[0-9.]+-aarch64-unknown-linux-gnu\\.tar\\.gz$"
-darwin_amd64  = "^tv-[0-9.]+-x86_64-apple-darwin\\.tar\\.gz$"
-darwin_arm64  = "^tv-[0-9.]+-aarch64-apple-darwin\\.tar\\.gz$"
+linux_amd64 = "^tv-[0-9.]+-x86_64-unknown-linux-musl\\.tar\\.gz$"
+linux_arm64 = "^tv-[0-9.]+-aarch64-unknown-linux-gnu\\.tar\\.gz$"
+darwin_amd64 = "^tv-[0-9.]+-x86_64-apple-darwin\\.tar\\.gz$"
+darwin_arm64 = "^tv-[0-9.]+-aarch64-apple-darwin\\.tar\\.gz$"
 windows_amd64 = "^tv-[0-9.]+-x86_64-pc-windows-msvc\\.zip$"
 
 # uu_grep is windows-only in .chezmoiexternals/grep.toml.
@@ -185,8 +185,8 @@ version = "0.1.269"
 repo = "raine/workmux"
 
 [tools.workmux.dotup.assets]
-linux_amd64  = "^workmux-linux-amd64\\.tar\\.gz$"
-linux_arm64  = "^workmux-linux-arm64\\.tar\\.gz$"
+linux_amd64 = "^workmux-linux-amd64\\.tar\\.gz$"
+linux_arm64 = "^workmux-linux-arm64\\.tar\\.gz$"
 darwin_amd64 = "^workmux-darwin-amd64\\.tar\\.gz$"
 darwin_arm64 = "^workmux-darwin-arm64\\.tar\\.gz$"
 
@@ -196,10 +196,10 @@ version = "4.54.1"
 repo = "mikefarah/yq"
 
 [tools.yq.dotup.assets]
-linux_amd64   = "^yq_linux_amd64$"
-linux_arm64   = "^yq_linux_arm64$"
-darwin_amd64  = "^yq_darwin_amd64$"
-darwin_arm64  = "^yq_darwin_arm64$"
+linux_amd64 = "^yq_linux_amd64$"
+linux_arm64 = "^yq_linux_arm64$"
+darwin_amd64 = "^yq_darwin_amd64$"
+darwin_arm64 = "^yq_darwin_arm64$"
 windows_amd64 = "^yq_windows_amd64\\.exe$"
 
 [tools.helm]
@@ -207,9 +207,9 @@ version = "4.3.1"
 repo = "helm/helm"
 
 [tools.helm.dotup.assets]
-linux_amd64   = "^helm-v[0-9.]+-linux-amd64\\.tar\\.gz$"
-linux_arm64   = "^helm-v[0-9.]+-linux-arm64\\.tar\\.gz$"
-darwin_amd64  = "^helm-v[0-9.]+-darwin-amd64\\.tar\\.gz$"
-darwin_arm64  = "^helm-v[0-9.]+-darwin-arm64\\.tar\\.gz$"
+linux_amd64 = "^helm-v[0-9.]+-linux-amd64\\.tar\\.gz$"
+linux_arm64 = "^helm-v[0-9.]+-linux-arm64\\.tar\\.gz$"
+darwin_amd64 = "^helm-v[0-9.]+-darwin-amd64\\.tar\\.gz$"
+darwin_arm64 = "^helm-v[0-9.]+-darwin-arm64\\.tar\\.gz$"
 windows_amd64 = "^helm-v[0-9.]+-windows-amd64\\.zip$"
 windows_arm64 = "^helm-v[0-9.]+-windows-arm64\\.zip$"
