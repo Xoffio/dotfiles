@@ -91,8 +91,10 @@ chezmoi apply -v
 ```
 
 **Pull in fresh downloads** for anything in `.chezmoiexternal.toml` (nvim,
-lazygit, ripgrep) — these are cached and skipped on a normal `apply`, so
-this has to be run manually when you want updates:
+lazygit, ripgrep) — these are cached by URL and skipped on a normal `apply`.
+Bumping a version in `.chezmoidata/tools.toml` changes the URL, so the next
+`apply` downloads it automatically. `-R` is only needed to re-fetch the *same*
+URL (e.g. a nightly build):
 
 ```bash
 chezmoi apply -R

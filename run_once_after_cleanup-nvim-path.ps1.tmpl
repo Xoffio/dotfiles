@@ -1,0 +1,29 @@
+{{- if eq .chezmoi.os "windows" }}
+# Migration: neovim used to live in ~/.local/share/nvim-app on Windows and was
+# put on PATH by a run_once script. It now installs into ~/.local/{bin,lib,share}
+# (see .chezmoiexternals/nvim.toml), so drop the stale PATH entry.
+#
+# The registry is edited directly on purpose: [Environment]::GetEnvironmentVariable
+# expands %VARS% and writing the result back would permanently destroy them.
+$target = Join-Path $env:USERPROFILE '.local\share\nvim-app\bin'
+$key = [Microsoft.Win32.Registry]::CurrentUser.OpenSubKey('Environment', $true)
+if (-not $key) { exit 0 }
+
+$raw = [string]$key.GetValue('Path', '', 'DoNotExpandEnvironmentNames')
+$new = (($raw -split ';') | Where-Object {
+    $_ -and
+    ($_.TrimEnd('\') -ne $target.TrimEnd('\')) -and
+    ($_.TrimEnd('\') -ne '%USERPROFILE%\.local\share\nvim-app\bin')
+}) -join ';'
+
+if ($new -ne $raw) {
+    $key.SetValue('Path', $new, 'ExpandString')
+    Write-Host "Removed $target from the User PATH."
+    # Raw registry writes do not broadcast; nudge running apps (no-op otherwise).
+    [Environment]::SetEnvironmentVariable('CHEZMOI_PATH_REFRESH', '1', 'User')
+    [Environment]::SetEnvironmentVariable('CHEZMOI_PATH_REFRESH', $null, 'User')
+} else {
+    Write-Host "$target is not on the User PATH."
+}
+$key.Close()
+{{- end }}
